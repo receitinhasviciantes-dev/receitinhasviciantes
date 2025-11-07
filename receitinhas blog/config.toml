@@ -1,0 +1,36 @@
+
+baseURL = "https://receitinhasviciantes.com/"
+languageCode = "pt-br"
+title = "Receitinhas Viciantes"
+theme = "PaperMod"
+
+[params]
+  description = "Receitas irresistíveis, práticas e com aquele toque de sabor que vicia!"
+  author = "Receitinhas Viciantes"
+  ShowReadingTime = true
+  defaultTheme = "auto"
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  comments = false
+  hideFooter = false
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Início"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "receitas"
+    name = "Receitas"
+    url = "/receitas/"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "sobre"
+    name = "Sobre"
+    url = "/sobre/"
+    weight = 3
